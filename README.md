@@ -9,7 +9,7 @@
 
 <div align=“center”>
 
-<img src="https://github.com/Shincyu/shinv2/blob/a02ce685fa04903e001e0a422c92c4539e44a555/IMG_3205.png" width="900">
+<img src="https://github.com/Shincyu/shinv2/blob/a02ce685fa04903e001e0a422c92c4539e44a555/IMG_3205.png" width="500">
 
 
 
